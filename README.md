@@ -10,7 +10,7 @@ Code for the article *Deep Learning Segmentation and Volume Estimation of Alveol
 | `evaluation/` | DSC, HD95, ASSD, volume agreement (Bland–Altman, ICC), per-cleft analysis, paired Wilcoxon tests with Holm correction |
 | `configs/datasets.json` | Case IDs of Datasets 1–5 and of the main and additional test sets |
 
-Case IDs are pseudonymous study numbers (`patient<N>.nii.gz`); they contain no patient
+Case IDs are pseudonymous study numbers (`case<N>.nii.gz`); they contain no patient
 information.
 
 ## Installation
